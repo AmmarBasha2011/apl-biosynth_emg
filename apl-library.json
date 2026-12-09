@@ -1,20 +1,20 @@
 {
-  "name": "biosynth_emg",
-  "package": "biosynth-emg",
-  "version": "1.0.0",
-  "title": "مكتبة biosynth_emg — مكتبة biosynth_emg للغة APL للغة APL",
-  "description": "مكتبة biosynth_emg للغة APL. كلمات عربية للغة APL تلف حزمة biosynth_emg.",
-  "entry": "biosynth_emg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "biosynth-emg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "biosynth_emg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-biosynth_emg"
+ "name": "biosynth_emg",
+ "package": "biosynth-emg",
+ "version": "1.0.0",
+ "title": "مكتبة biosynth_emg للغة APL",
+ "description": "مكتبة biosynth_emg للغة APL. كلمات عربية للغة APL تلف حزمة biosynth_emg.",
+ "entry": "biosynth_emg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "biosynth-emg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "biosynth_emg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-biosynth_emg"
 }
