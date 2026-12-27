@@ -3,7 +3,7 @@
   "package": "biosynth-emg",
   "version": "1.0.0",
   "title": "مكتبة biosynth_emg للغة APL",
-  "description": "مكتبة biosynth_emg للغة APL. كلمات عربية للغة APL تلف حزمة biosynth_emg. seaborn (~288 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "description": "مكتبة biosynth_emg للغة APL. كلمات عربية للغة APL تلف حزمة biosynth_emg. seaborn (~288 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it. seaborn (~500 KB) is ours, not upstream's: the distribution declares nothing that pulls seaborn and its import names it.",
   "entry": "biosynth_emg_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
