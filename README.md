@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة biosynth_emg للغة APL
 
 مكتبة biosynth_emg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `biosynth_emg`.
